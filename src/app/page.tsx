@@ -10,7 +10,14 @@ export default function HomePage() {
     <ThemeProvider 
       defaultButtonVariant="shift-hover" 
       defaultTextAnimation="entrance-slide" 
-      borderRadius="soft"
+      borderRadius="soft" 
+      contentWidth="medium" 
+      sizing="medium" 
+      background="circleGradient" 
+      cardStyle="glass-elevated" 
+      primaryButtonStyle="gradient" 
+      secondaryButtonStyle="glass" 
+      headingFontWeight="normal"
     >
       <div id="nav" data-section="nav">
         <NavbarStyleApple 
@@ -23,6 +30,7 @@ export default function HomePage() {
           title="Empowering Innovation Through AI" 
           description="AiViqo delivers high-end digital agency services tailored for the future of enterprise software and automation." 
           tag="PREMIUM AGENCY" 
+          background={{variant: "canvas-reveal"}} 
           rating={5} 
           ratingText="Trusted by industry leaders globally." 
           mediaItems={[
@@ -38,6 +46,7 @@ export default function HomePage() {
           title="Comprehensive AI Services" 
           description="From custom machine learning models to enterprise digital transformation, we scale your potential." 
           textboxLayout="split" 
+          useInvertedBackground={false} 
           features={[
             {title: "Digital Transformation", description: "Revitalize your legacy systems with modern cloud infrastructure.", imageSrc: "http://img.b2bpic.net/free-photo/saas-concept-collage_23-2149399284.jpg", imageAlt: "Transformation"},
             {title: "AI & Automation", description: "Implement autonomous workflows that boost organizational efficiency.", imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-biorobots-concept_23-2149524390.jpg", imageAlt: "AI Automation"},
