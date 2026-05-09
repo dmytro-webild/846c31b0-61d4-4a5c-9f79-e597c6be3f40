@@ -6,7 +6,18 @@ import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
 
 export default function ContactPage() {
   return (
-    <ThemeProvider defaultButtonVariant="shift-hover" defaultTextAnimation="entrance-slide" borderRadius="soft">
+    <ThemeProvider 
+      defaultButtonVariant="shift-hover" 
+      defaultTextAnimation="entrance-slide" 
+      borderRadius="soft" 
+      contentWidth="medium" 
+      sizing="medium" 
+      background="circleGradient" 
+      cardStyle="glass-elevated" 
+      primaryButtonStyle="gradient" 
+      secondaryButtonStyle="glass" 
+      headingFontWeight="normal"
+    >
       <div id="nav" data-section="nav">
         <NavbarStyleApple 
           brandName="AiViqo"
@@ -21,6 +32,8 @@ export default function ContactPage() {
           imageSrc="http://img.b2bpic.net/free-photo/team-diverse-coworkers-modern-office-discuss-their-project-together_93675-133516.jpg"
           mediaAnimation="opacity"
           buttonText="Send Request"
+          background={{variant: "plain"}}
+          useInvertedBackground={false}
         />
       </div>
       <div id="footer" data-section="footer">
