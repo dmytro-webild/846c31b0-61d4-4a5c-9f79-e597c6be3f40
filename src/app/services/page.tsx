@@ -6,7 +6,18 @@ import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
 
 export default function ServicesPage() {
   return (
-    <ThemeProvider defaultButtonVariant="shift-hover" defaultTextAnimation="entrance-slide" borderRadius="soft">
+    <ThemeProvider 
+      defaultButtonVariant="shift-hover" 
+      defaultTextAnimation="entrance-slide" 
+      borderRadius="soft" 
+      contentWidth="medium" 
+      sizing="medium" 
+      background="circleGradient" 
+      cardStyle="glass-elevated" 
+      primaryButtonStyle="gradient" 
+      secondaryButtonStyle="glass" 
+      headingFontWeight="normal"
+    >
       <div id="nav" data-section="nav">
         <NavbarStyleApple 
           brandName="AiViqo"
@@ -20,6 +31,7 @@ export default function ServicesPage() {
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           textboxLayout="split"
+          useInvertedBackground={false}
           products={[
             { id: "s1", name: "Strategy & Consulting", price: "From $5k", imageSrc: "http://img.b2bpic.net/free-photo/3d-render-vs-company-metal-letter-logo_460848-6493.jpg" },
             { id: "s2", name: "Enterprise Development", price: "From $15k", imageSrc: "http://img.b2bpic.net/free-photo/smartwatch-with-people-icons-around-world_1134-391.jpg" },
